@@ -1,0 +1,10 @@
+
+  name: "coreunloader"
+  displayName: "核心装卸器[v498]"
+  description: "群:606757250"
+  author: "原作者：XXXUAN   Bug测试员：皇甫2y，此项目经过干煸有后重写"
+  main: "CoreUnloader_X42.CoreUnloaderMain_X42"
+  version: 498
+  minGameVersion: 154
+  hidden: false
+  java: true
